@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" font-family="IBM Plex Sans, Segoe UI, Helvetica, Arial, sans-serif" role="img" aria-label="Breaches by quarter: public today and expected within a year">
+<rect width="720" height="380" fill="#fff"/>
+<line x1="40" x2="708" y1="338.0" y2="338.0" stroke="#4b5560"/>
+<text x="34.0" y="342.0" fill="#4b5560" font-size="10.5" text-anchor="end" font-weight="400">0</text>
+<line x1="40" x2="708" y1="268.0" y2="268.0" stroke="#dfe4ea"/>
+<text x="34.0" y="272.0" fill="#4b5560" font-size="10.5" text-anchor="end" font-weight="400">200</text>
+<line x1="40" x2="708" y1="198.0" y2="198.0" stroke="#dfe4ea"/>
+<text x="34.0" y="202.0" fill="#4b5560" font-size="10.5" text-anchor="end" font-weight="400">400</text>
+<line x1="40" x2="708" y1="128.0" y2="128.0" stroke="#dfe4ea"/>
+<text x="34.0" y="132.0" fill="#4b5560" font-size="10.5" text-anchor="end" font-weight="400">600</text>
+<line x1="40" x2="708" y1="58.0" y2="58.0" stroke="#dfe4ea"/>
+<text x="34.0" y="62.0" fill="#4b5560" font-size="10.5" text-anchor="end" font-weight="400">800</text>
+<text x="4.0" y="15.0" fill="#14181d" font-size="12" text-anchor="start" font-weight="600">Breaches, by the quarter in which they happened</text>
+<rect x="4" y="27" width="11" height="11" rx="2" fill="#1b5fa8"/>
+<text x="21.0" y="37.0" fill="#4b5560" font-size="11" text-anchor="start" font-weight="400">public on 22 November 2026</text>
+<rect x="200" y="27" width="11" height="11" rx="2" fill="#b9d0e8"/>
+<text x="217.0" y="37.0" fill="#4b5560" font-size="11" text-anchor="start" font-weight="400">expected to come out within a year</text>
+<line x1="430" x2="430" y1="26" y2="39" stroke="#14181d" stroke-width="1.5"/>
+<text x="438.0" y="37.0" fill="#4b5560" font-size="11" text-anchor="start" font-weight="400">80% of the past answers fell inside</text>
+<rect x="50.3" y="171.4" width="40.1" height="166.6" fill="#1b5fa8"/>
+<text x="70.4" y="164.1" fill="#14181d" font-size="11" text-anchor="middle" font-weight="600">477</text>
+<text x="70.4" y="354.0" fill="#4b5560" font-size="11" text-anchor="middle" font-weight="400">Q1</text>
+<text x="70.4" y="370.0" fill="#14181d" font-size="11" text-anchor="middle" font-weight="600">2024</text>
+<rect x="111.1" y="212.4" width="40.1" height="125.6" fill="#1b5fa8"/>
+<text x="131.1" y="205.0" fill="#14181d" font-size="11" text-anchor="middle" font-weight="600">360</text>
+<text x="131.1" y="354.0" fill="#4b5560" font-size="11" text-anchor="middle" font-weight="400">Q2</text>
+<rect x="171.8" y="183.3" width="40.1" height="154.7" fill="#1b5fa8"/>
+<text x="191.8" y="175.6" fill="#14181d" font-size="11" text-anchor="middle" font-weight="600">444</text>
+<text x="191.8" y="354.0" fill="#4b5560" font-size="11" text-anchor="middle" font-weight="400">Q3</text>
+<rect x="232.5" y="149.0" width="40.1" height="189.0" fill="#1b5fa8"/>
+<text x="252.5" y="141.0" fill="#14181d" font-size="11" text-anchor="middle" font-weight="600">543</text>
+<text x="252.5" y="354.0" fill="#4b5560" font-size="11" text-anchor="middle" font-weight="400">Q4</text>
+<rect x="293.2" y="174.2" width="40.1" height="163.8" fill="#1b5fa8"/>
+<text x="313.3" y="165.8" fill="#14181d" font-size="11" text-anchor="middle" font-weight="600">472</text>
+<text x="313.3" y="354.0" fill="#4b5560" font-size="11" text-anchor="middle" font-weight="400">Q1</text>
+<text x="313.3" y="370.0" fill="#14181d" font-size="11" text-anchor="middle" font-weight="600">2025</text>
+<rect x="354.0" y="202.2" width="40.1" height="135.8" fill="#1b5fa8"/>
+<path d="M354.0 200.2V203.0q0 -4 4 -4h32.1q4 0 4 4V200.2z" fill="#b9d0e8"/>
+<text x="374.0" y="192.0" fill="#14181d" font-size="11" text-anchor="middle" font-weight="600">397</text>
+<text x="374.0" y="217.2" fill="#fff" font-size="11" text-anchor="middle" font-weight="400">388</text>
+<text x="374.0" y="354.0" fill="#4b5560" font-size="11" text-anchor="middle" font-weight="400">Q2</text>
+<rect x="414.7" y="169.3" width="40.1" height="168.7" fill="#1b5fa8"/>
+<path d="M414.7 167.3V164.9q0 -4 4 -4h32.1q4 0 4 4V167.3z" fill="#b9d0e8"/>
+<text x="434.7" y="153.9" fill="#14181d" font-size="11" text-anchor="middle" font-weight="600">506</text>
+<text x="434.7" y="184.3" fill="#fff" font-size="11" text-anchor="middle" font-weight="400">482</text>
+<text x="434.7" y="354.0" fill="#4b5560" font-size="11" text-anchor="middle" font-weight="400">Q3</text>
+<rect x="475.4" y="201.2" width="40.1" height="136.8" fill="#1b5fa8"/>
+<path d="M475.4 199.2V190.1q0 -4 4 -4h32.1q4 0 4 4V199.2z" fill="#b9d0e8"/>
+<line x1="495.5" x2="495.5" y1="191.7" y2="181.6" stroke="#14181d" stroke-width="1.5"/>
+<text x="495.5" y="174.6" fill="#14181d" font-size="11" text-anchor="middle" font-weight="600">434</text>
+<text x="495.5" y="216.2" fill="#fff" font-size="11" text-anchor="middle" font-weight="400">391</text>
+<text x="495.5" y="354.0" fill="#4b5560" font-size="11" text-anchor="middle" font-weight="400">Q4</text>
+<rect x="536.1" y="202.9" width="40.1" height="135.1" fill="#1b5fa8"/>
+<path d="M536.1 200.9V175.1q0 -4 4 -4h32.1q4 0 4 4V200.9z" fill="#b9d0e8"/>
+<line x1="556.2" x2="556.2" y1="178.4" y2="161.9" stroke="#14181d" stroke-width="1.5"/>
+<text x="556.2" y="154.9" fill="#14181d" font-size="11" text-anchor="middle" font-weight="600">477</text>
+<text x="556.2" y="217.9" fill="#fff" font-size="11" text-anchor="middle" font-weight="400">386</text>
+<text x="556.2" y="354.0" fill="#4b5560" font-size="11" text-anchor="middle" font-weight="400">Q1</text>
+<text x="556.2" y="370.0" fill="#14181d" font-size="11" text-anchor="middle" font-weight="600">2026</text>
+<rect x="596.9" y="230.6" width="40.1" height="107.4" fill="#1b5fa8"/>
+<path d="M596.9 228.6V176.8q0 -4 4 -4h32.1q4 0 4 4V228.6z" fill="#b9d0e8"/>
+<line x1="616.9" x2="616.9" y1="187.2" y2="151.8" stroke="#14181d" stroke-width="1.5"/>
+<text x="616.9" y="144.8" fill="#14181d" font-size="11" text-anchor="middle" font-weight="600">472</text>
+<text x="616.9" y="245.6" fill="#fff" font-size="11" text-anchor="middle" font-weight="400">307</text>
+<text x="616.9" y="354.0" fill="#4b5560" font-size="11" text-anchor="middle" font-weight="400">Q2</text>
+<rect x="657.6" y="260.6" width="40.1" height="77.4" fill="#1b5fa8"/>
+<path d="M657.6 258.6V137.2q0 -4 4 -4h32.1q4 0 4 4V258.6z" fill="#b9d0e8"/>
+<line x1="677.6" x2="677.6" y1="165.1" y2="54.2" stroke="#14181d" stroke-width="1.5"/>
+<text x="677.6" y="47.2" fill="#14181d" font-size="11" text-anchor="middle" font-weight="600">585</text>
+<text x="677.6" y="275.6" fill="#fff" font-size="11" text-anchor="middle" font-weight="400">221</text>
+<text x="677.6" y="354.0" fill="#4b5560" font-size="11" text-anchor="middle" font-weight="400">Q3</text>
+</svg>
