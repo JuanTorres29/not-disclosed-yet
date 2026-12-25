@@ -63,7 +63,9 @@ notices of the last twelve months only. The same method, on AI incidents:
 ## What it does not say
 
 - **How many breaches there are in the country.** These are four states, and only what has to be notified.
-- **How many had an AI behind them.** The notices don't say.
+- **How many had an AI behind them.** The notices don't say. In the whole snapshot, 115 attacks out of 60,276
+  are marked with a part played by AI, and half of those are dated on the first of a month: too few and too
+  rough to do this with them.
 - **Why.** More breaches, or more companies that comply, look the same here.
 
 ## Where the data come from
@@ -71,8 +73,9 @@ notices of the last twelve months only. The same method, on AI incidents:
 The portals of the four states, through the snapshot of 18 December 2026 of
 [Breachcomber](https://paradigm3.org/research/breachcomber-about/), by Paradigm 3 (CC0), which brings together 26
 sources and tells which notices are about the same breach. Its other states come without the day of the breach,
-or have gaps. Washington's come from its Attorney General's Office, Consumer Protection Division. [`data/notices.csv`](data/notices.csv) keeps three things of each breach: the state, the day it
-happened and the day of its first notice. No names.
+or have gaps. Washington's come from its Attorney General's Office, Consumer Protection Division.
+[`data/notices.csv`](data/notices.csv) keeps three things of each breach: the state, the day it happened and
+the day of its first notice. No names.
 
 ## Run it
 
