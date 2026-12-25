@@ -26,7 +26,7 @@ A year on, the second quarter of 2025 stands at 388 and the third at 482.
 ## Is it a rise?
 
 Probably. The fair comparison is at the same age, and since April this year has been ahead of every other
-except the spring of 2023, when one hole in a file-transfer program (MOVEit) hit hundreds of organisations at once.
+except the spring of 2023, when one hole in a file-transfer program (MOVEit) hit hundreds of organizations at once.
 
 | Public on 22 November of its own year | 2022 | 2023 | 2024 | 2025 | 2026 |
 | --- | ---: | ---: | ---: | ---: | ---: |
@@ -85,4 +85,4 @@ python late.py            # every number above, and the figure
 python -m pytest tests
 ```
 
-The code is under the [MIT licence](LICENSE), and the data are CC0.
+The code is under the [MIT license](LICENSE), and the data are CC0.
